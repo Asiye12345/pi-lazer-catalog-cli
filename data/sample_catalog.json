@@ -3,6 +3,9 @@
     "sku": "LNS-01",
     "name_tr": "Fiber Lazer Koruyucu Lens",
     "name_en": "Fiber Laser Protective Lens",
+    "name_de": "Faserlaser-Schutzlinse",
+    "name_ru": "Защитная линза для волоконного лазера",
+    "name_ar": "عدسة واقية لليزر الليفي",
     "diameter_mm": 37.0,
     "thickness_mm": 7.0,
     "stock_qty": 15
@@ -11,6 +14,9 @@
     "sku": "NOZ-02",
     "name_tr": "Tek Katmanlı Nozul",
     "name_en": "Single Layer Nozzle",
+    "name_de": "Einzeldüse",
+    "name_ru": "Однослойное сопло",
+    "name_ar": "فوهة أحادية الطبقة",
     "diameter_mm": 0.0,
     "thickness_mm": 15.0,
     "stock_qty": -3
